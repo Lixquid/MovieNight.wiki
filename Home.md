@@ -68,3 +68,15 @@ and you *must* be logged into it on https://jackbox.tv
 >
 > For example, `:Snar~squish:`.
 </details>
+
+## Less Common Questions
+
+<details>
+<summary><strong>Why do we stream on our own service? Why not use Twitch?</strong></summary>
+
+Twitch already has some existing limitations: a limit on custom emoticons, a static text chat structure, a stream delay set by Twitch's CDN.
+
+Unfortunately, in early 2021, Twitch took the decision to ban all VPN using users from talking in the text chat, without question or warning. This revealed ultimately how fragile the streaming setup was, and it was decided to pursue an independent solution; ultimately leading to this hosted MovieNight instance.
+
+This has borne benefits already: we have no restrictions on emotes or emote modifiers, link highlighting / image embedding / other chat system modifications are possible, the stream delay was reduced for a significant number of users, and critically there is no invisible force outside of our community that can arbitrarily silence anyone in chat at a moment's notice.
+</details>
